@@ -1,0 +1,73 @@
+/* ===== Глобальные переменные темы ===== */
+
+:root {
+  /* Цвета фона */
+  --bg-main: #0f0f0f;
+  --bg-elevated: #1a1a1a;
+  --bg-elevated-soft: #181818;
+  --bg-border: #2e2e2e;
+
+  /* Акценты */
+  --accent: #ff6a00;
+  --accent-soft: rgba(255, 106, 0, 0.15);
+  --danger: #d93636;
+
+  /* Текст */
+  --text-main: #ffffff;
+  --text-muted: #a0a0a0;
+
+  /* Эффекты */
+  --shadow-soft: 0 0 15px rgba(0, 0, 0, 0.6);
+  --radius-base: 12px;
+  --radius-small: 8px;
+  --transition-fast: 0.15s ease-out;
+}
+
+/* ===== Сброс и базовая типографика ===== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+}
+
+/* Ссылки */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Кнопки */
+
+button {
+  font-family: inherit;
+}
+
+/* Для плавных анимаций */
+
+* {
+  transition: background-color var(--transition-fast),
+              color var(--transition-fast),
+              border-color var(--transition-fast),
+              box-shadow var(--transition-fast),
+              transform var(--transition-fast);
+}
